@@ -1,0 +1,17 @@
+# Selection sort
+# Consider 0th position value as min_value
+#run 2 loops of i and j and compare i and j for minimum -> if found replace with i or swap the values
+
+# TC -> O(N(N+1)/2) -> O(N^2) -> quadratic time complexity
+# SC -> O(1) -> constant space complexity
+
+nums = [5,7,8,4,1,6,9,2]
+
+def selection_sort(nums):
+    n= len(nums)
+    for i in range(0,n):
+        min_index = i
+        for j in range(i+1,n):
+            if nums[j] < nums[min_index]:
+                min_index = j
+        nums[i], nums[min_index] = nums[min_index], nums[i]
