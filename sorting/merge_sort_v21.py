@@ -1,5 +1,8 @@
 # Q - merge two sort array 
 
+# TC -> O(log`2`N)xN -> O(NlogN)
+# SC -> O(N)
+
 left = [1,2,3,4]
 right = [1,1,2,3,4,6,7]
 
